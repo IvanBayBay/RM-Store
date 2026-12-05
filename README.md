@@ -1,6 +1,6 @@
 # RM Store
 
-Segundo avance del proyecto de Desarrollo de Portales Web I de la Universidad Católica de Honduras (UNICAH), III período académico de 2026. El sitio presenta a RM Store, un comercio de Tegucigalpa, Honduras, y permite consultar productos y encargos personales por WhatsApp.
+Proyecto final de Desarrollo de Portales Web I de la Universidad Católica de Honduras (UNICAH), III período académico de 2026. El sitio presenta a RM Store, un comercio de Tegucigalpa, Honduras, y permite consultar productos y encargos personales por WhatsApp.
 
 ## Objetivos
 
@@ -10,7 +10,7 @@ Segundo avance del proyecto de Desarrollo de Portales Web I de la Universidad Ca
 
 ## Tecnologías
 
-HTML5 y CSS3 externo con Flexbox, variables CSS, pseudoclases, posicionamiento, transiciones y diseño mobile first. La cuadrícula de 12 columnas usa las clases `grid`, `row`, `col-*`, `col-m-*`, `col-l-*` y `col-xl-*`, con los puntos de quiebre de clase a 768, 1025 y 1328 px. Montserrat se carga desde Google Fonts.
+HTML5 y CSS3 externo con Flexbox, variables CSS, pseudoclases, posicionamiento, transiciones y diseño mobile first. La cuadrícula de 12 columnas usa las clases `grid`, `row`, `col-*`, `col-m-*`, `col-l-*` y `col-xl-*`, con los puntos de quiebre de clase a 768, 1025 y 1328 px. Montserrat se carga desde Google Fonts. El menú y la validación se implementaron en JavaScript externo con eventos del DOM y variables de alcance local.
 
 ## Estructura
 
@@ -28,6 +28,10 @@ RM-Store/
 │   ├── banners/
 │   ├── branding/
 │   └── productos/
+├── javascript/
+│   ├── script.js
+│   └── validator.js
+├── .nojekyll
 ├── .gitignore
 └── README.md
 ```
@@ -42,9 +46,15 @@ python -m http.server 8765 --bind 127.0.0.1
 
 Abre [RM Store en el servidor local](http://127.0.0.1:8765/). El sitio funciona sin un paso de compilación. Montserrat requiere conexión a Google Fonts y el sitio cuenta con una fuente alternativa.
 
-## Estado del segundo avance
+## Publicación
 
-Las cinco páginas están implementadas y comparten el encabezado, la navegación y el pie. El catálogo contiene ejemplos con enlaces de consulta al WhatsApp comercial. El formulario de contacto es una demostración de interfaz con el envío deshabilitado.
+El sitio se publica desde la raíz de la rama principal. [RM Store en GitHub Pages](https://ivanbaybay.github.io/RM-Store/)
+
+## Funcionalidades
+
+Las cinco páginas comparten el encabezado, la navegación y el pie. El menú desplegable móvil usa eventos de JavaScript y conserva un menú visible cuando el navegador deshabilita JavaScript. El catálogo presenta ejemplos con enlaces para consultar al WhatsApp comercial. La página de Encargos USA incorpora el proceso aportado por el equipo. [Aporte de Encargos USA](https://github.com/IvanBayBay/RM-Store/pull/1)
+
+El formulario verifica los campos requeridos y el correo opcional. Cuando los datos son válidos, el sitio muestra el texto y prepara un enlace para abrirlo como borrador en WhatsApp. La persona revisa y envía el mensaje desde WhatsApp.
 
 Las cinco páginas se probaron en Google Chrome a 320, 390, 768, 1024, 1366 y 1920 px.
 
@@ -54,8 +64,7 @@ Los logotipos y las aplicaciones se extrajeron de los archivos de marca proporci
 
 - Fotografías autorizadas de los productos reales, nombres, variantes, precios y disponibilidad.
 - Enlaces oficiales de Instagram y Facebook.
-- Flujo de encargos, disponibilidad de viajes y condiciones de cotización y entrega.
-- Canal o servicio de recepción si se decide habilitar el formulario en una fase posterior.
+- Disponibilidad, condiciones de pago y entrega de cada encargo al momento de cotizar.
 
 ## Colaboración
 

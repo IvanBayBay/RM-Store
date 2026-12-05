@@ -8,13 +8,17 @@
     <link rel="icon" href="imgs/branding/favicon-rm.png" type="image/png">
     <link rel="stylesheet" href="css/grid.css">
     <link rel="stylesheet" href="css/styles.css">
+    <script src="javascript/script.js" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
     <header class="site-header">
         <div class="container header-inner">
             <a class="brand" href="index.html"><img src="imgs/branding/logo-horizontal.png" alt="RM Store" width="351" height="93"></a>
-            <nav class="site-nav" aria-label="Navegación principal">
+            <button class="button button--outline-gold menu-toggle" id="menu-toggle" type="button" aria-label="Menú principal" aria-controls="menu-principal" aria-expanded="false" hidden>
+                <span class="menu-icon" aria-hidden="true"></span>
+            </button>
+            <nav class="site-nav" id="menu-principal" aria-label="Navegación principal">
                 <ul>
                     <li><a href="index.html" aria-current="page">Inicio</a></li>
                     <li><a href="catalogo.html">Catálogo</a></li>
@@ -168,7 +172,7 @@
             <div class="order-panel-copy">
                 <p class="location">Encargos USA</p>
                 <h2 id="encargos-usa">¿Buscas un producto de Estados Unidos?</h2>
-                <p>Consulta por encargos personales cuando RM Store tenga viajes disponibles.</p>
+                <p>Consulta cómo encargar un producto y recibe una cotización en lempiras.</p>
                 <a class="button button--gold" href="encargos.html">Conocer el proceso</a>
             </div>
             <figure class="order-visual">
@@ -193,6 +197,7 @@
             <div class="footer-brand">
                 <a class="brand" href="index.html"><img src="imgs/branding/logo-horizontal.png" alt="RM Store" width="351" height="93"></a>
                 <p>Tegucigalpa, Honduras</p>
+                <p class="footer-project">Proyecto académico de Portales Web I</p>
             </div>
             <nav class="footer-nav" aria-label="Páginas de RM Store">
                 <h2>Explora RM Store</h2>

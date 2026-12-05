@@ -3,18 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Encarga productos desde Estados Unidos con RM Store. Compramos en línea o con nuestros representantes y nos encargamos de todo el proceso.">
+    <meta name="description" content="Conoce el proceso para consultar y cotizar encargos desde Estados Unidos con RM Store.">
     <title>Encargos USA | RM Store</title>
     <link rel="icon" href="imgs/branding/favicon-rm.png" type="image/png">
     <link rel="stylesheet" href="css/grid.css">
     <link rel="stylesheet" href="css/styles.css">
+    <script src="javascript/script.js" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
     <header class="site-header">
         <div class="container header-inner">
             <a class="brand" href="index.html"><img src="imgs/branding/logo-horizontal.png" alt="RM Store" width="351" height="93"></a>
-            <nav class="site-nav" aria-label="Navegación principal">
+            <button class="button button--outline-gold menu-toggle" id="menu-toggle" type="button" aria-label="Menú principal" aria-controls="menu-principal" aria-expanded="false" hidden>
+                <span class="menu-icon" aria-hidden="true"></span>
+            </button>
+            <nav class="site-nav" id="menu-principal" aria-label="Navegación principal">
                 <ul>
                     <li><a href="index.html">Inicio</a></li>
                     <li><a href="catalogo.html">Catálogo</a></li>
@@ -31,7 +35,7 @@
         <section class="page-hero">
             <div class="container">
                 <h1>Encargos USA</h1>
-                <p>No necesariamente solo cuando viajamos. Podemos hacerte las compras directamente en línea o manejar el proceso con algunos representantes que tenemos en Estados Unidos. Nos encargamos de todo el proceso.</p>
+                <p>Consulta por productos de Estados Unidos. Según el artículo, RM Store revisa opciones de compra en línea o con sus representantes.</p>
             </div>
         </section>
 
@@ -40,62 +44,50 @@
                 <div class="section-heading">
                     <div>
                         <h2 id="proceso">Nuestro proceso</h2>
-                        <p>Así trabajamos cada encargo desde que nos contactas hasta que recibes tu producto en la puerta de tu casa.</p>
+                        <p>Comparte los datos del artículo para conocer el costo en lempiras y las opciones de entrega.</p>
                     </div>
                 </div>
                 <ol class="row steps">
                     <li class="col-12 col-m-6 col-l-4">
                         <div class="step">
                             <span class="step-number" aria-hidden="true">1</span>
-                            <p>El cliente nos envía el producto que desea cotizar con sus especificaciones de estilo, colores, talla u otras según aplique.</p>
+                            <h3>Comparte el producto</h3>
+                            <p>Envía el enlace o el nombre del artículo e indica el modelo, el color y la talla cuando correspondan.</p>
                         </div>
                     </li>
                     <li class="col-12 col-m-6 col-l-4">
                         <div class="step">
                             <span class="step-number" aria-hidden="true">2</span>
-                            <p>Nosotros validamos si el producto lo podemos obtener con nuestros proveedores.</p>
+                            <h3>Confirma la disponibilidad</h3>
+                            <p>RM Store revisa si puede conseguir el producto con sus proveedores.</p>
                         </div>
                     </li>
                     <li class="col-12 col-m-6 col-l-4">
                         <div class="step">
                             <span class="step-number" aria-hidden="true">3</span>
-                            <p>Preparamos una cotización al cliente y le damos el total en lempiras que costaría traerle sus productos a la puerta de su casa.</p>
+                            <h3>Revisa la cotización</h3>
+                            <p>Consulta el total en lempiras, el anticipo, la forma de entrega y el plazo estimado.</p>
                         </div>
                     </li>
                     <li class="col-12 col-m-6 col-l-4">
                         <div class="step">
                             <span class="step-number" aria-hidden="true">4</span>
-                            <p>Le brindamos un tiempo o fecha estimada de entrega.</p>
+                            <h3>Autoriza la compra</h3>
+                            <p>Confirma las condiciones del encargo. Cuando se realiza la compra, RM Store te comparte la confirmación.</p>
                         </div>
                     </li>
                     <li class="col-12 col-m-6 col-l-4">
                         <div class="step">
                             <span class="step-number" aria-hidden="true">5</span>
-                            <p>El cliente debe confirmar el depósito del 50% sobre el total para proceder con la compra del producto.</p>
+                            <h3>Sigue la importación</h3>
+                            <p>RM Store coordina el traslado a Honduras y la recepción con sus proveedores aduaneros.</p>
                         </div>
                     </li>
                     <li class="col-12 col-m-6 col-l-4">
                         <div class="step">
                             <span class="step-number" aria-hidden="true">6</span>
-                            <p>Procedemos con la compra y le enviamos foto de confirmación al cliente del producto adquirido.</p>
-                        </div>
-                    </li>
-                    <li class="col-12 col-m-6 col-l-4">
-                        <div class="step">
-                            <span class="step-number" aria-hidden="true">7</span>
-                            <p>Gestionamos la importación del producto a Honduras con nuestros proveedores aduaneros.</p>
-                        </div>
-                    </li>
-                    <li class="col-12 col-m-6 col-l-4">
-                        <div class="step">
-                            <span class="step-number" aria-hidden="true">8</span>
-                            <p>Recibimos el producto de parte del agente aduanero.</p>
-                        </div>
-                    </li>
-                    <li class="col-12 col-m-6 col-l-4">
-                        <div class="step">
-                            <span class="step-number" aria-hidden="true">9</span>
-                            <p>Notificamos al cliente que ya tenemos su producto y pedimos el depósito del saldo pendiente, mismo que puede cancelar contra la entrega.</p>
+                            <h3>Coordina la entrega</h3>
+                            <p>Cuando el producto esté disponible, acuerda con RM Store la entrega y el pago del saldo.</p>
                         </div>
                     </li>
                 </ol>
@@ -122,6 +114,7 @@
             <div class="footer-brand">
                 <a class="brand" href="index.html"><img src="imgs/branding/logo-horizontal.png" alt="RM Store" width="351" height="93"></a>
                 <p>Tegucigalpa, Honduras</p>
+                <p class="footer-project">Proyecto académico de Portales Web I</p>
             </div>
             <nav class="footer-nav" aria-label="Páginas de RM Store">
                 <h2>Explora RM Store</h2>
