@@ -487,6 +487,13 @@ textarea {
     object-fit: cover;
 }
 
+.category-card img.perfume-image,
+.product-image.perfume-image {
+    padding: 0.8rem;
+    background: var(--blanco);
+    object-fit: scale-down;
+}
+
 .category-card span {
     padding: 0.75rem 0.65rem;
     font-size: 0.88rem;
@@ -522,6 +529,24 @@ textarea {
     background: #f6edd9;
 }
 
+.catalog-products {
+    padding-top: clamp(2.25rem, 4.4vw, 3.5rem);
+}
+
+.catalog-group {
+    scroll-margin-top: 1.25rem;
+}
+
+.catalog-group + .catalog-group {
+    margin-top: clamp(2.75rem, 5vw, 4.75rem);
+    padding-top: clamp(2rem, 4vw, 3.25rem);
+    border-top: 1px solid var(--borde);
+}
+
+.catalog-group:target h2 {
+    color: var(--dorado-oscuro);
+}
+
 .product-card {
     display: flex;
     flex: 1;
@@ -550,6 +575,21 @@ textarea {
     font-weight: 700;
 }
 
+.product-price {
+    color: var(--tinta);
+    font-size: 1.28rem;
+    font-weight: 800;
+}
+
+.product-body .product-status {
+    padding: 0.2rem 0.55rem;
+    border-radius: 0.3rem;
+    background: #f6edd9;
+    color: var(--dorado-oscuro);
+    font-size: 0.81rem;
+    font-weight: 700;
+}
+
 .product-context span {
     color: var(--texto-secundario);
 }
@@ -563,18 +603,14 @@ textarea {
 }
 
 .catalog-order {
-    display: flex;
-    flex: 1;
-    align-items: center;
-    min-height: 17rem;
+    margin-top: 2rem;
     padding: clamp(1.4rem, 3vw, 2.75rem);
     border-radius: var(--radio);
     background: radial-gradient(ellipse at 100% 0%, #352918, var(--oscuro) 70%);
     color: var(--blanco);
 }
 
-.catalog-order h3 {
-    max-width: 13ch;
+.catalog-order h2 {
     font-size: clamp(1.45rem, 2.8vw, 2.15rem);
 }
 

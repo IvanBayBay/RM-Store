@@ -27,6 +27,7 @@ RM-Store/
 ├── imgs/
 │   ├── banners/
 │   ├── branding/
+│   ├── perfumes/
 │   └── productos/
 ├── javascript/
 │   ├── script.js
@@ -52,17 +53,17 @@ El sitio se publica desde la raíz de la rama principal. [RM Store en GitHub Pag
 
 ## Funcionalidades
 
-Las cinco páginas comparten el encabezado, la navegación y el pie. El menú desplegable móvil usa eventos de JavaScript y conserva un menú visible cuando el navegador deshabilita JavaScript. El catálogo presenta ejemplos con enlaces para consultar al WhatsApp comercial. La página de Encargos USA incorpora el proceso aportado por el equipo. [Aporte de Encargos USA](https://github.com/IvanBayBay/RM-Store/pull/1)
+Las cinco páginas comparten el encabezado, la navegación y el pie. El menú desplegable móvil usa eventos de JavaScript y conserva un menú visible cuando el navegador deshabilita JavaScript. El catálogo muestra perfumes para hombres, mujeres y unisex con precios en lempiras y enlaces de consulta por WhatsApp. Las fichas de Sauvage Eau de Parfum y Stronger With You Intensely indican su disponibilidad por pedido. La página de Encargos USA incorpora el proceso aportado por el equipo. [Aporte de Encargos USA](https://github.com/IvanBayBay/RM-Store/pull/1)
 
 El formulario verifica los campos requeridos y el correo opcional. Cuando los datos son válidos, el sitio muestra el texto y prepara un enlace para abrirlo como borrador en WhatsApp. La persona revisa y envía el mensaje desde WhatsApp.
 
 Las cinco páginas se probaron en Google Chrome a 320, 390, 768, 1024, 1366 y 1920 px.
 
-Los logotipos y las aplicaciones se extrajeron de los archivos de marca proporcionados por RM Store. Los bodegones y las fotografías de producto se generaron para ilustrar el alcance del sitio y están identificados como ejemplos.
+Los logotipos y las aplicaciones se extrajeron de los archivos de marca proporcionados por RM Store. Las fotos de los perfumes fueron compartidas por el equipo y se optimizaron en WebP. Los banners y las imágenes de camisetas, tenis, suplementos y vitaminas se identifican como ilustrativos.
 
 ## Pendiente de validar con RM Store
 
-- Fotografías autorizadas de los productos reales, nombres, variantes, precios y disponibilidad.
+- Fotografías y detalles comerciales de camisetas, tenis, suplementos y vitaminas. Consultar la disponibilidad de los perfumes por WhatsApp.
 - Enlaces oficiales de Instagram y Facebook.
 - Disponibilidad, condiciones de pago y entrega de cada encargo al momento de cotizar.
 
